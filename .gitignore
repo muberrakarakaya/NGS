@@ -1,0 +1,8 @@
+.DS_Store
+data/
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.bam
+*.sam
