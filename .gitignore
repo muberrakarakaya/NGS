@@ -1,8 +1,42 @@
+# macOS
 .DS_Store
-data/
+
+# Tüm ham ve işlenmiş veriler
+data/raw/*
+data/processed/*
+data/reference/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/reference/.gitkeep
+
+# Sonuçlar (figures/tables hariç)
+results/*
+!results/figures/
+!results/tables/
+
+# Biyoinformatik dosya tipleri
 *.fastq
 *.fastq.gz
 *.fq
 *.fq.gz
-*.bam
+*.sra
 *.sam
+*.bam
+*.bai
+*.cram
+*.vcf
+*.vcf.gz
+*.tbi
+*.csi
+
+# Python / R
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.Rhistory
+.RData
+
+# Geçici
+*.log
+logs/
+tmp/
