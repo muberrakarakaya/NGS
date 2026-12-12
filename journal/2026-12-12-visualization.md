@@ -32,3 +32,16 @@ We generated two plots using the `airway` dataset and saved them in `results/fig
 1. Jolliffe, I. T., & Cadima, J. (2016). Principal component analysis: a review and recent developments. *Philosophical Transactions of the Royal Society A*. [DOI: 10.1098/rsta.2015.0202](https://doi.org/10.1098/rsta.2015.0202)
 2. Blighe, K., et al. (2018). EnhancedVolcano: Publication-ready volcano plots with enhanced colouring and labeling. *R package version*. [Link](https://bioconductor.org/packages/release/bioc/html/EnhancedVolcano.html)
 3. Love, M. I., et al. (2014). Moderated estimation of fold change and dispersion for RNA-seq data with DESeq2. *Genome Biology*. [DOI: 10.1186/s13059-014-0550-8](https://doi.org/10.1186/s13059-014-0550-8)
+
+---
+
+## Detailed Interpretation of the Plots
+
+### PCA Plot Analysis
+- **Variance Explained:** PC1 explains 48% of the variance, and PC2 explains 23%.
+- **Separation:** There is a clean, clear separation between the untreated (`untrt`, red) and treated (`trt`, cyan) samples along the PC1 axis. This indicates that dexamethasone treatment caused a **massive global shift** in the transcriptome of the airway smooth muscle cells.
+- **Replicates:** The biological replicates within each group cluster tightly together, demonstrating high experimental reproducibility.
+
+### Volcano Plot Analysis
+- **Top Genes:** Our key genes of interest (SPARCL1, CACNB2, DUSP1, SAMHD1, MAOA) are located at the very top of the volcano, with `-log10(padj)` values well over 100. 
+- **Biological Impact:** This confirms that the changes in expression are not due to random chance but are highly significant biological responses to the glucocorticoid treatment.
