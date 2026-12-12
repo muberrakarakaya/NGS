@@ -10,10 +10,11 @@ Welcome to my NGS learning journey! This repository documents my daily progress,
 | 02 | SAM/BAM & Alignment | BWA-MEM, SAM flags, CIGAR, `samtools` | [Day 2](journal/2026-12-06-sam-bam-alignment.md) |
 | 03 | Variant Calling & VCF | `bcftools`, paired-end alignment, SNP/Indel detection | [Day 3](journal/2026-12-07-vcf-variant-calling.md) |
 | 04 | RNA-seq & Counting | `featureCounts`, GTF annotation, Gene Expression | [Day 4](journal/2026-12-10-rnaseq-counting.md) |
-| 05 | Differential Expression | DESeq2, **SPARCL1, DUSP1, SAMHD1, MAOA**, FDR | [Day 5](journal/2026-12-11-deseq2-analysis.md) |
+| 05 | Differential Expression | DESeq2, SPARCL1, DUSP1, FDR | [Day 5](journal/2026-12-11-deseq2-analysis.md) |
+| 06 | Visualization | PCA, Volcano Plot, ggplot2, EnhancedVolcano | [Day 6](journal/2026-12-12-visualization.md) |
 
 ## 🛠️ Environment & Tools
 All analyses use the `ngs` Conda environment (`environment.yml`).
 - **Data:** [ENA SRR390728](https://www.ebi.ac.uk/ena/browser/view/SRR390728) & [Bioconductor Airway](https://bioconductor.org/packages/release/data/experiment/html/airway.html)
 - **Reference:** [UCSC hg38 chr22](https://hgdownload.soe.ucsc.edu/goldenPath/hg38/chromosomes/chr22.fa.gz)
-- **Tools:** `FastQC`, `BWA`, `samtools`, `bcftools`, `featureCounts`, `DESeq2`
+- **Tools:** `FastQC`, `BWA`, `samtools`, `bcftools`, `featureCounts`, `DESeq2`, `EnhancedVolcano`
