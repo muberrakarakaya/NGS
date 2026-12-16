@@ -27,7 +27,7 @@ Every FASTQ record consists of exactly 4 lines:
 | Q30     | 0.1%              | 99.9%    | `?`        | 63          |
 | Q40     | 0.01%             | 99.99%   | `I`        | 73          |
 
-*Reference:* [Illumina Quality Scores](https://emea.support.illumina.com/content/dam/illumina-support/documents/documentation/system_documentation/miseq/miseq-system-guide-v3-15038394-04.pdf) (Page 65)
+*Reference:* [Illumina Sequencing Quality Scores](https://www.illumina.com/science/technology/next-generation-sequencing/plan-experiments/quality-scores.html)
 
 ## Real Data Analysis: SRR390728
 
@@ -56,3 +56,27 @@ Therefore, the 1.2% Q3 bases are a mix of `N`s and genuinely low-quality base ca
 1. **FASTQ Format:** Cock, P. J. A., et al. (2010). "The Sanger FASTQ file format for sequences with quality scores, and the Solexa/Illumina FASTQ variants." *Nucleic Acids Research*. [DOI: 10.1093/nar/gkp1137](https://doi.org/10.1093/nar/gkp1137)
 2. **Phred Scores:** Ewing, B., & Green, P. (1998). "Base-calling of automated sequencer traces using phred. II. Error probabilities." *Genome Research*. [DOI: 10.1101/gr.8.3.186](https://doi.org/10.1101/gr.8.3.186)
 3. **Data Source:** [ENA Accession SRR390728](https://www.ebi.ac.uk/ena/browser/view/SRR390728)
+
+---
+
+## Quality Score Reference (Illumina Official)
+
+The Illumina documentation defines a quality score as:
+
+> **Q = −10 log10(e)**
+
+where **e** is the estimated probability that a base call is incorrect.
+
+| Quality Score | Probability of Incorrect Base Call | Base Call Accuracy |
+|---------------|-------------------------------------|---------------------|
+| Q10 | 1 in 10 | 90% |
+| Q20 | 1 in 100 | 99% |
+| Q30 | 1 in 1,000 | 99.9% |
+
+**Key point:** Q30 is considered a **benchmark for quality** in NGS — at this level, virtually all reads are perfect with no errors or ambiguities [Illumina].
+
+**Source:** [Illumina Sequencing Quality Scores](https://www.illumina.com/science/technology/next-generation-sequencing/plan-experiments/quality-scores.html)
+
+**Original Phred papers:**
+- Ewing, B., Hillier, L., Wendl, M. C., & Green, P. (1998). Base-calling of automated sequencer traces using Phred. I. Accuracy assessment. *Genome Research*, 8(3), 175–185.
+- Ewing, B., & Green, P. (1998). Base-calling of automated sequencer traces using Phred. II. Error probabilities. *Genome Research*, 8(3), 186–194.
