@@ -33,3 +33,16 @@ A targeted search of the complete GSEA results resolves this:
 The GSEA methodology paper has been added to the reference list:
 
 **Subramanian, A., et al. (2005).** Gene set enrichment analysis: a knowledge-based approach for interpreting genome-wide expression profiles. *PNAS*, 102(43), 15545–15550. [DOI: 10.1073/pnas.0506580102](https://doi.org/10.1073/pnas.0506580102) | [PMC1239896](https://pmc.ncbi.nlm.nih.gov/articles/PMC1239896/)
+
+---
+
+## Additional Figures
+
+In addition to the initial GO BP figures (`gsea_go_top3.png`, `gsea_go_ridge.png`), the following figures were generated to complete the Day 8 visual analysis:
+
+- **`gsea_kegg_top3.png`** — GSEA KEGG top-3 enrichment curves (Autophagy, Adipocytokine signaling, Adherens junction). Shows where each pathway's members sit in the ranked list.
+- **`gsea_kegg_ridge.png`** — Ridge plot of log2FC distributions for the top 15 KEGG pathways.
+- **`gsea_combined_barplot.png`** — Combined bar plot of the top 10 GO BP and KEGG pathways by |NES|. Provides a single-glance overview of the full GSEA landscape.
+- **`ora_vs_gsea_comparison.png`** — Side-by-side comparison of shared GO BP terms between ORA (Day 7) and GSEA (Day 8). Demonstrates methodological concordance where the same biological themes emerge from both approaches.
+
+These figures complete the Day 8 visual analysis and support the main conclusion: **ORA and GSEA are complementary, not redundant**.
